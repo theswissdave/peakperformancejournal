@@ -360,6 +360,24 @@ form.anfrage{display:flex;flex-direction:column;gap:16px;min-width:0}
   font-family:var(--mono);font-size:.92rem;word-break:break-all;color:var(--ink);
 }
 
+
+/* ---------- video review ---------- */
+.videowrap{display:grid;grid-template-columns:1fr;gap:24px}
+@media (min-width:860px){.videowrap{grid-template-columns:1.5fr 1fr;gap:32px;align-items:start}}
+.vplayer{position:relative;background:#000;border:1px solid var(--line);border-radius:2px;overflow:hidden;aspect-ratio:16/9}
+.vplayer img{width:100%;height:100%;object-fit:cover}
+.vplayer iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vplay{
+  position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:12px;border:0;cursor:pointer;color:#fff;font-family:var(--display);font-weight:600;font-size:1rem;
+  background:linear-gradient(0deg,rgba(0,0,0,.5),rgba(0,0,0,.1));
+}
+.vplay svg{width:64px;height:64px;fill:#fff;background:var(--signal);border-radius:50%;padding:17px;box-shadow:0 8px 28px rgba(0,0,0,.45);transition:transform .15s ease}
+.vplay:hover svg{transform:scale(1.06)}
+.vplay:focus-visible{outline:2px solid var(--signal);outline-offset:3px}
+.vside img{width:100%;height:auto;border:1px solid var(--line);border-radius:2px}
+.vside figcaption{font-family:var(--mono);font-size:.68rem;letter-spacing:.11em;text-transform:uppercase;color:var(--muted);padding-block:12px}
+
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 
@@ -563,6 +581,11 @@ form.anfrage{display:flex;flex-direction:column;gap:16px;min-width:0}
   </div>
 </section>
 
+<div class="band">
+  <img src="img/durban-journal.jpg" alt="Ausgefülltes Peak Performance Journal auf einem Cafétisch in Durban" loading="lazy">
+</div>
+<div class="wrap"><div class="band-cap">Durban, November 2026 — vier Minuten, bevor der Tag losgeht.</div></div>
+
 <hr class="rule">
 
 <!-- KAPITEL -->
@@ -621,6 +644,30 @@ form.anfrage{display:flex;flex-direction:column;gap:16px;min-width:0}
     </div>
   </div>
 </section>
+<hr class="rule">
+
+<!-- VIDEO REVIEW -->
+<section>
+  <div class="wrap col stack" style="margin-bottom:30px">
+    <div class="eyebrow">Video · Durban, November 2026</div>
+    <h2>Der Autor selbst, 9'000 km von zu Hause.</h2>
+    <p class="lead">Morgens um sieben in einem Café in Südafrika, Trainingslager. Das Journal liegt auf dem Tisch — genau so benutze ich es selbst, jeden Tag.</p>
+  </div>
+  <div class="wrap videowrap">
+    <div class="vplayer" id="vplayer">
+      <img src="img/durban-review.jpg" alt="David Habluetzel mit dem Peak Performance Journal in Durban" loading="lazy">
+      <button class="vplay" type="button" id="vplay" aria-label="Review-Video abspielen">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        <span>Review ansehen</span>
+      </button>
+    </div>
+    <figure class="vside" style="margin:0">
+      <img src="img/durban-tagesseite.jpg" alt="Ausgefüllte Tagesseite im Peak Performance Journal" loading="lazy">
+      <figcaption>Eine ausgefüllte Tagesseite — Durban, November 2026</figcaption>
+    </figure>
+  </div>
+</section>
+
 <hr class="rule">
 
 <!-- WALL -->
@@ -914,6 +961,23 @@ form.anfrage{display:flex;flex-direction:column;gap:16px;min-width:0}
         setTimeout(function(){ btn.textContent = 'Adresse kopieren'; }, 2400);
       }catch(e){}
     }
+  });
+})();
+</script>
+
+<script>
+(function(){
+  var btn = document.getElementById('vplay');
+  var box = document.getElementById('vplayer');
+  if(!btn || !box) return;
+  btn.addEventListener('click', function(){
+    var f = document.createElement('iframe');
+    f.src = 'https://drive.google.com/file/d/162OLbNQo5ohwHVg6BINI4RX4xqz8Z1_k/preview';
+    f.title = 'Review von David Habluetzel';
+    f.allow = 'autoplay; fullscreen';
+    f.setAttribute('allowfullscreen','');
+    box.innerHTML = '';
+    box.appendChild(f);
   });
 })();
 </script>
