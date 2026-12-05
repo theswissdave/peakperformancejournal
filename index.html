@@ -4,8 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Das Peak Performance Journal — David Habluetzel</title>
-<meta name="description" content="Das Peak Performance Journal von David Habluetzel, 4× Olympionike: 262 Seiten, sechs Monate Struktur, vier Minuten pro Tag. Dein Kompass für Erfolg in Karriere, Sport und Leben.">
+<meta name="description" content="Das Peak Performance Journal von David Habluetzel, 4× Olympionike: 266 Seiten, sechs Monate Struktur, vier Minuten pro Tag. Dein Kompass für Erfolg in Karriere, Sport und Leben.">
 <link rel="canonical" href="https://peakperformancejournal.ch/">
+<link rel="alternate" hreflang="de" href="https://peakperformancejournal.ch/">
+<link rel="alternate" hreflang="en" href="https://peakperformancejournal.ch/english/">
+<link rel="alternate" hreflang="x-default" href="https://peakperformancejournal.ch/">
 <meta name="theme-color" content="#eef1f3">
 
 <meta property="og:type" content="book">
@@ -13,7 +16,7 @@
 <meta property="og:title" content="Das Peak Performance Journal">
 <meta property="og:description" content="Sechs Monate Struktur für deine Ziele — von 4×-Olympionike David Habluetzel.">
 <meta property="og:url" content="https://peakperformancejournal.ch/">
-<meta property="og:image" content="https://peakperformancejournal.ch/img/cover.jpg">
+<meta property="og:image" content="https://peakperformancejournal.ch/img/book-hero.jpg">
 <meta property="og:locale" content="de_CH">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -144,7 +147,7 @@ section{padding-block:clamp(52px,7vw,96px)}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 
 .facts{display:flex;flex-wrap:wrap;gap:0;margin-top:34px;border-top:1px solid var(--line)}
-.fact{flex:1 1 140px;min-width:0;padding:14px 16px 14px 0;border-right:1px solid var(--line)}
+.fact{flex:1 1 112px;min-width:0;padding:14px 16px 14px 0;border-right:1px solid var(--line)}
 .fact:last-child{border-right:0}
 .fact .n{font-family:var(--display);font-weight:800;font-size:1.45rem;line-height:1;font-variant-numeric:tabular-nums}
 .fact .l{font-family:var(--mono);font-size:.68rem;letter-spacing:.11em;text-transform:uppercase;color:var(--muted);margin-top:7px;line-height:1.35}
@@ -382,12 +385,32 @@ form.anfrage{display:flex;flex-direction:column;gap:16px;min-width:0}
 .vside figcaption{font-family:var(--mono);font-size:.68rem;letter-spacing:.11em;text-transform:uppercase;color:var(--muted);padding-block:12px}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+/* ---------- produktbilder / 2. auflage / autoren-review ---------- */
+.shot{background:#fff;border:1px solid var(--line);border-radius:2px;padding:clamp(10px,2.2vw,20px);box-shadow:var(--shadow)}
+.shot img{display:block;width:100%;height:auto}
+.shot-cap{font-family:var(--mono);font-size:.64rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);text-align:center;margin-top:16px}
+.edition{align-self:flex-start;display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:2px;padding:8px 14px}
+.edition i{width:7px;height:7px;border-radius:50%;background:var(--signal);flex:none}
+.review{border:1px solid var(--line);border-radius:2px;background:var(--surface);padding:clamp(22px,3.6vw,44px);display:grid;grid-template-columns:1fr;gap:30px;align-items:start}
+@media (min-width:900px){.review{grid-template-columns:1fr 290px;gap:48px}}
+.review p+p{margin-top:15px}
+.proof{display:flex;flex-direction:column;margin-top:30px;border-top:1px solid var(--line)}
+.proof div{padding-block:13px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:86px 1fr;gap:4px 16px;align-items:baseline;font-size:.95rem;color:var(--muted)}
+@media (max-width:520px){.proof div{grid-template-columns:1fr}}
+.proof b{font-family:var(--mono);font-size:.66rem;font-weight:500;letter-spacing:.11em;text-transform:uppercase;color:var(--ink);flex:none;width:86px}
+.topbar-act{display:flex;align-items:center;gap:8px;flex:none}
+.lang-btn{white-space:nowrap}
+@media (max-width:760px){.lang-btn .lang-long{display:none}.topbar .btn-sm{padding:8px 12px;font-size:.82rem}}
+@media (min-width:761px){.lang-btn .lang-short{display:none}}
 </style>
 
 <div class="topbar">
   <div class="wrap topbar-in">
-    <div class="brand"><b>Peak Performance Journal</b> — David Habluetzel</div>
-    <a class="btn btn-primary btn-sm" href="https://www.amazon.de/dp/B0DT6C8W8B" target="_blank" rel="noopener">Auf Amazon bestellen</a>
+    <div class="brand"><b>Peak Performance Journal</b> · David Habluetzel</div>
+    <div class="topbar-act">
+      <a class="btn btn-ghost btn-sm lang-btn" href="/english/" hreflang="en" lang="en" aria-label="Go to English version"><span class="lang-long">Go to English version</span><span class="lang-short">EN</span> <span class="btn-arrow">→</span></a>
+      <a class="btn btn-primary btn-sm" href="https://www.amazon.de/dp/B0DT6C8W8B" target="_blank" rel="noopener">Auf Amazon bestellen</a>
+    </div>
   </div>
 </div>
 
@@ -395,27 +418,28 @@ form.anfrage{display:flex;flex-direction:column;gap:16px;min-width:0}
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <div class="eyebrow">6 Monate · 4 Minuten pro Tag · Taschenbuch</div>
+      <div class="eyebrow">2. Auflage · 6 Monate · 4 Minuten pro Tag</div>
       <h1>Entfalte dein Peak Potenzial.</h1>
       <p class="lead">Das Journal, das ich als Profisportler für mich selbst gebaut habe — damit Ziele nicht im Kopf bleiben, sondern auf Papier stehen und erreicht werden. Dein Kompass für Karriere, Sport und Leben.</p>
+      <div style="margin-top:24px"><span class="edition"><i></i>Neu: die 2. Auflage ist online</span></div>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://www.amazon.de/dp/B0DT6C8W8B" target="_blank" rel="noopener">Jetzt auf Amazon bestellen <span class="btn-arrow">→</span></a>
         <a class="btn btn-ghost" href="#teams">Für mein Team</a>
       </div>
       <div class="facts">
         <div class="fact"><div class="n">4×</div><div class="l">Olympische Spiele</div></div>
-        <div class="fact"><div class="n">262</div><div class="l">Seiten</div></div>
+        <div class="fact"><div class="n">266</div><div class="l">Seiten</div></div>
         <div class="fact"><div class="n">6</div><div class="l">Monate Struktur</div></div>
         <div class="fact"><div class="n">4 Min</div><div class="l">pro Tag</div></div>
       </div>
     </div>
 
     <div class="cover-stage">
-      <div>
-        <div class="cover">
-          <img src="img/cover.jpg" alt="Buchcover: Das Peak Performance Journal von David Habluetzel">
-        </div>
-        <div class="cover-note">Taschenbuch · erhältlich auf Amazon.de</div>
+      <div style="width:100%">
+        <figure class="shot" style="margin:0">
+          <img src="img/book-hero.jpg" width="1240" height="969" alt="Das Peak Performance Journal, stehend von vorne, mit sichtbarem Buchrücken">
+        </figure>
+        <div class="shot-cap">266 Seiten · 2. Auflage · erhältlich auf Amazon.de</div>
       </div>
     </div>
   </div>
@@ -620,6 +644,29 @@ form.anfrage{display:flex;flex-direction:column;gap:16px;min-width:0}
 
 <hr class="rule">
 
+<!-- 2. AUFLAGE -->
+<section>
+  <div class="wrap photo-col">
+    <figure class="shot" style="margin:0">
+      <img src="img/book-front-back.jpg" width="1100" height="1250" loading="lazy" alt="Vorder- und Rückseite des Peak Performance Journals">
+    </figure>
+    <div class="stack">
+      <span class="edition"><i></i>Neu: die 2. Auflage ist online</span>
+      <h2>Die zweite Auflage ist da.</h2>
+      <p>Seit der ersten Auflage habe ich gesammelt, was mir Leserinnen und Leser, Teams und Trainer zurückgemeldet haben, und was mir beim täglichen Benutzen selbst aufgefallen ist. Daraus ist diese Version entstanden.</p>
+      <div class="tlist light">
+        <div><b>Überarbeiteter Inhalt.</b> Die Theorie vorne ist kürzer und klarer. Du kommst schneller ins Tun.</div>
+        <div><b>Meine Geschichte konkreter.</b> Weniger allgemein, mehr echte Situationen: was ich gemacht habe, als nichts lief.</div>
+        <div><b>Bessere Anleitung zum Ziel.</b> Die Schritte vom Dreijahresziel bis zum heutigen Morgen greifen sauberer ineinander.</div>
+        <div><b>Neue Tagesseiten.</b> Wechselnde Fragen am Seitenende, damit die Reflexion nach vier Wochen nicht zur Routine wird.</div>
+      </div>
+      <p class="small">Wenn du jetzt bestellst, bekommst du automatisch die aktuelle Auflage.</p>
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
 <!-- AUTOR -->
 <section>
   <div class="wrap">
@@ -647,6 +694,40 @@ form.anfrage{display:flex;flex-direction:column;gap:16px;min-width:0}
     </div>
   </div>
 </section>
+<hr class="rule">
+
+<!-- REVIEW VOM AUTOR -->
+<section>
+  <div class="wrap col stack" style="margin-bottom:34px">
+    <div class="eyebrow">Meine Review, vom Autor selbst</div>
+    <h2>Warum ich möchte, dass du dieses Journal in die Hand nimmst.</h2>
+  </div>
+  <div class="wrap">
+    <div class="review">
+      <div>
+        <p class="lead">Keine bezahlte Rezension, keine fremde Stimme. Ich habe dieses Journal gebaut und ich benutze es selbst jeden Tag. Darum schreibe ich dir das hier persönlich.</p>
+        <p>Vor meinem letzten Comeback lag ich wieder im Spital. Kreuzband gerissen, dazu nochmals eine Operation am Meniskus. Danach ein ganzes Jahr ohne Snowboard. Kein Training in der Pipe, kein Wettkampf, keine Garantie, dass ich überhaupt zurückkomme.</p>
+        <p>Was mir in diesem Jahr geblieben ist, war eine einzige Gewohnheit: jeden Tag ein Eintrag in dieses Buch. Vier Minuten am Morgen. Meine drei wichtigsten Prioritäten, drei Dinge, für die ich dankbar bin, und eine Lektion vom Tag. Mehr nicht.</p>
+        <p>Im Januar 2026 stand ich wieder am Start, mein erster Weltcup nach der Pause. Und ich bin direkt auf mein erstes Weltcup-Podest gefahren.</p>
+        <p>Ein Notizbuch heilt kein Knie, das ist klar. Aber es hat mir in einem Jahr ohne Resultate jeden Tag gezeigt, dass ich trotzdem vorwärts komme. Schwarz auf weiss. Als es wieder ernst galt, war der Kopf bereit, weil er zwölf Monate lang jeden Morgen geübt hatte.</p>
+        <p><b>Was das für dich heisst:</b> Du brauchst keinen Spitzensport, damit das funktioniert. Du brauchst ein Ziel, vier Minuten am Tag und ein Buch, das die richtigen Fragen schon für dich vorbereitet hat. Genau dafür gibt es dieses Journal.</p>
+        <div class="proof">
+          <div><b>Vorher</b><span>Kreuzband-Operation, erneute Operation am Meniskus, ein Jahr ohne Snowboard.</span></div>
+          <div><b>Geändert</b><span>Jeden Tag ein Eintrag in dieses Journal. Vier Minuten, ohne Ausnahme.</span></div>
+          <div><b>Nachher</b><span>Erster Weltcup nach der Pause, Januar 2026: mein erstes Weltcup-Podest.</span></div>
+        </div>
+        <div class="sig">Swissdave<span>David Habluetzel · 4× Olympionike</span></div>
+      </div>
+      <div>
+        <figure class="shot" style="margin:0">
+          <img src="img/book-3d.jpg" width="828" height="1100" loading="lazy" alt="Das Peak Performance Journal von vorne, mit sichtbarem Buchrücken">
+        </figure>
+        <div class="shot-cap">Das Journal, das ich selbst benutze</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <hr class="rule">
 
 <!-- VIDEO REVIEW -->
