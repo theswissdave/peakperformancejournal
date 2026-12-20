@@ -181,6 +181,14 @@ section{padding-block:clamp(52px,7vw,96px)}
 .photo-col{display:grid;grid-template-columns:1fr;gap:26px;align-items:center}
 @media (min-width:820px){.photo-col{grid-template-columns:.85fr 1.15fr;gap:48px}}
 .photo-col img{width:100%;height:auto;box-shadow:var(--shadow)}
+.podium-duo{display:grid;grid-template-columns:1fr;gap:28px}
+@media (min-width:760px){.podium-duo{grid-template-columns:1fr 1fr;gap:34px}}
+.podium-duo figure{margin:0}
+.podium-duo img{display:block;width:100%;height:auto;box-shadow:var(--shadow)}
+.podium-duo figcaption{
+  font-family:var(--mono);font-size:.64rem;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--muted);margin-top:14px
+}
 
 /* ---------- claims strip ---------- */
 .claims{background:var(--surface);border-block:1px solid var(--line)}
@@ -668,8 +676,8 @@ form.anfrage{display:flex;flex-direction:column;gap:16px;min-width:0}
       <div>
         <div class="eyebrow">The author</div>
         <h2 style="margin-top:12px">David Habluetzel</h2>
-        <p style="margin-top:18px">At 17 I went to my first Olympic Games in Sochi and finished fifth in the halfpipe, right behind Shaun White. After that came six knee surgeries, four torn cruciate ligaments and a brain haemorrhage that almost ended my career. The doctors told me to stop.</p>
-        <p>What brought me back was not a harder training plan. It was a notebook. In 2024 I came back as the best European in the halfpipe World Cup standings, and in the same winter I built this journal out of ten years of notes.</p>
+        <p style="margin-top:18px">At 17 I went to my first Olympic Games in Sochi and finished fifth in the halfpipe, right behind Shaun White. After that came seven knee surgeries, four torn cruciate ligaments and a brain haemorrhage that almost ended my career. The doctors told me to stop.</p>
+        <p>What brought me back was not a harder training plan. It was a notebook. In 2024 I came back as the best European in the halfpipe World Cup standings, and in the same winter I built this journal out of ten years of notes. Since then I have been on a World Cup podium twice, most recently in December 2026.</p>
         <blockquote class="author-q">«As a professional freestyle snowboarder, creating this journal was one of my personal goals. It has transformed my own journey, and I look forward to supporting you on yours.»</blockquote>
         <div class="sig">Swissdave<span>David Habluetzel · Zurich &amp; Laax</span></div>
       </div>
@@ -678,13 +686,24 @@ form.anfrage{display:flex;flex-direction:column;gap:16px;min-width:0}
 </section>
 
 <section style="padding-top:0">
-  <div class="wrap photo-col">
-    <img src="../img/podium.jpg" alt="David Habluetzel on the podium at the World Cup in Calgary, January 2026">
-    <div class="stack">
-      <div class="eyebrow">World Cup Calgary · January 2026</div>
-      <p class="pull" style="max-width:22ch">Every one of those goals was on paper first.</p>
-      <p style="margin-top:20px">Second place, my biggest result since the comeback. Before that came months in which I wrote down every morning what I was working on that day. No secret, no shortcut. Just the goal in front of me every single day, until it happened.</p>
-    </div>
+  <div class="wrap col stack" style="margin-bottom:30px">
+    <div class="eyebrow">Two World Cup podiums in eleven months</div>
+    <h2>The proof is not inside this book. It is on the podium.</h2>
+  </div>
+  <div class="wrap podium-duo">
+    <figure>
+      <img src="../img/podium-china.jpg" alt="David Habluetzel with his medal on the podium at the halfpipe World Cup in Secret Garden, China, December 2026" loading="lazy">
+      <figcaption>Secret Garden, China · 11 December 2026 · 3rd place</figcaption>
+    </figure>
+    <figure>
+      <img src="../img/podium.jpg" alt="David Habluetzel on the podium at the World Cup in Calgary, January 2026" loading="lazy">
+      <figcaption>Calgary, Canada · January 2026 · 2nd place</figcaption>
+    </figure>
+  </div>
+  <div class="wrap col stack" style="margin-top:34px">
+    <p class="pull" style="max-width:26ch">Every one of those goals was on paper first.</p>
+    <p>In January 2026 I took my first World Cup podium in Calgary, ten years after my first World Cup start. Eleven months later, on 11 December 2026, I finished third at the season opener in Secret Garden. At 30 years old, after four torn cruciate ligaments.</p>
+    <p>There was no shortcut and no secret in between. Just four minutes every morning: three priorities, three things I am grateful for, one lesson from the day. Exactly the pages that are in your journal too.</p>
   </div>
 </section>
 <hr class="rule">
@@ -701,13 +720,13 @@ form.anfrage{display:flex;flex-direction:column;gap:16px;min-width:0}
         <p class="lead">No paid review, no borrowed voice. I built this journal and I use it myself every day. That is why I am writing this to you personally.</p>
         <p>Before my last comeback I was back in hospital. A torn cruciate ligament, and on top of that another operation on my meniscus. Then a full year without a snowboard. No training in the pipe, no competition, no guarantee that I would come back at all.</p>
         <p>What I had left that year was one single habit: one entry in this book every day. Four minutes in the morning. My three most important priorities, three things I was grateful for, and one lesson from the day. Nothing more.</p>
-        <p>In January 2026 I was back on the start list for my first World Cup after that break. And I went straight to my first World Cup podium.</p>
+        <p>In January 2026 I was back on the start list for my first World Cup after that break. And I went straight to my first World Cup podium. Eleven months later, at the season opener in China in December 2026, the second one followed.</p>
         <p>A notebook does not heal a knee, that much is obvious. But through a year without results it showed me every day that I was still moving forward. In black and white. When it counted again, my head was ready, because it had practised every morning for twelve months.</p>
         <p><b>What that means for you:</b> you do not need elite sport for this to work. You need a goal, four minutes a day, and a book that has already prepared the right questions for you. That is exactly what this journal is for.</p>
         <div class="proof">
           <div><b>Before</b><span>Cruciate ligament surgery, another meniscus operation, one year without a snowboard.</span></div>
           <div><b>Changed</b><span>One entry in this journal every day. Four minutes, no exceptions.</span></div>
-          <div><b>After</b><span>First World Cup back, January 2026: my first World Cup podium.</span></div>
+          <div><b>After</b><span>January 2026 my first World Cup podium, December 2026 my second.</span></div>
         </div>
         <div class="sig">Swissdave<span>David Habluetzel · 4-time Olympian</span></div>
       </div>

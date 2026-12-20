@@ -181,6 +181,14 @@ section{padding-block:clamp(52px,7vw,96px)}
 .photo-col{display:grid;grid-template-columns:1fr;gap:26px;align-items:center}
 @media (min-width:820px){.photo-col{grid-template-columns:.85fr 1.15fr;gap:48px}}
 .photo-col img{width:100%;height:auto;box-shadow:var(--shadow)}
+.podium-duo{display:grid;grid-template-columns:1fr;gap:28px}
+@media (min-width:760px){.podium-duo{grid-template-columns:1fr 1fr;gap:34px}}
+.podium-duo figure{margin:0}
+.podium-duo img{display:block;width:100%;height:auto;box-shadow:var(--shadow)}
+.podium-duo figcaption{
+  font-family:var(--mono);font-size:.64rem;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--muted);margin-top:14px
+}
 
 /* ---------- claims strip ---------- */
 .claims{background:var(--surface);border-block:1px solid var(--line)}
@@ -481,7 +489,7 @@ form.anfrage{display:flex;flex-direction:column;gap:16px;min-width:0}
   <img src="img/speaker.jpg" alt="David Habluetzel auf der Bühne bei einem Vortrag über Resilienz" loading="lazy">
 </div>
 <div class="wrap">
-  <p class="credit"><b>Der Autor:</b> David Habluetzel — 4× Olympionike, Profi-Snowboarder und Motivationsspeaker.</p>
+  <p class="credit"><b>Der Autor:</b> David Habluetzel, 4× Olympionike, Profi-Snowboarder und Motivationsspeaker.</p>
 </div>
 
 <hr class="rule">
@@ -675,9 +683,9 @@ form.anfrage{display:flex;flex-direction:column;gap:16px;min-width:0}
       <div>
         <div class="eyebrow">Der Autor</div>
         <h2 style="margin-top:12px">David Habluetzel</h2>
-        <p style="margin-top:18px">Mit 17 an meinen ersten Olympischen Spielen in Sotschi: Fünfter in der Halfpipe, direkt hinter Shaun White. Danach sechs Knieoperationen, vier Kreuzbandrisse und eine Hirnblutung, die meine Karriere fast beendet hätte. Die Ärzte rieten mir aufzuhören.</p>
-        <p>Zurückgebracht hat mich kein härterer Trainingsplan, sondern ein Notizbuch. 2024 kam ich als bester Europäer der Halfpipe-Weltcupwertung zurück — und baute im selben Winter aus zehn Jahren Notizen dieses Journal.</p>
-        <blockquote class="author-q">«Als Freestyle-Profi-Snowboarder war es eines meiner Ziele, dieses Journal zu entwickeln — und es hat meine persönliche Reise entscheidend verändert. Ich freue mich darauf, dich damit auf deinem Weg zu begleiten.»</blockquote>
+        <p style="margin-top:18px">Mit 17 an meinen ersten Olympischen Spielen in Sotschi: Fünfter in der Halfpipe, direkt hinter Shaun White. Danach sieben Knieoperationen, vier Kreuzbandrisse und eine Hirnblutung, die meine Karriere fast beendet hätte. Die Ärzte rieten mir aufzuhören.</p>
+        <p>Zurückgebracht hat mich kein härterer Trainingsplan, sondern ein Notizbuch. 2024 kam ich als bester Europäer der Halfpipe-Weltcupwertung zurück und baute im selben Winter aus zehn Jahren Notizen dieses Journal. Seither bin ich zweimal auf ein Weltcup-Podest gefahren, zuletzt im Dezember 2026.</p>
+        <blockquote class="author-q">«Als Freestyle-Profi-Snowboarder war es eines meiner Ziele, dieses Journal zu entwickeln, und es hat meine persönliche Reise entscheidend verändert. Ich freue mich darauf, dich damit auf deinem Weg zu begleiten.»</blockquote>
         <div class="sig">Swissdave<span>David Habluetzel · Zürich &amp; Laax</span></div>
       </div>
     </div>
@@ -685,13 +693,24 @@ form.anfrage{display:flex;flex-direction:column;gap:16px;min-width:0}
 </section>
 
 <section style="padding-top:0">
-  <div class="wrap photo-col">
-    <img src="img/podium.jpg" alt="David Habluetzel auf dem Podium beim Weltcup in Calgary, Januar 2026">
-    <div class="stack">
-      <div class="eyebrow">Weltcup Calgary · Januar 2026</div>
-      <p class="pull" style="max-width:22ch">Jedes dieser Ziele stand zuerst auf Papier.</p>
-      <p style="margin-top:20px">2. Platz — mein grösster Erfolg seit dem Comeback. Davor Monate, in denen ich jeden Morgen aufgeschrieben habe, woran ich an diesem Tag arbeite. Kein Geheimnis, keine Abkürzung. Nur jeden Tag das Ziel vor Augen, bis es so weit war.</p>
-    </div>
+  <div class="wrap col stack" style="margin-bottom:30px">
+    <div class="eyebrow">Zwei Weltcup-Podeste in elf Monaten</div>
+    <h2>Der Beweis steht nicht in diesem Buch. Er steht auf dem Podest.</h2>
+  </div>
+  <div class="wrap podium-duo">
+    <figure>
+      <img src="img/podium-china.jpg" alt="David Habluetzel mit Medaille auf dem Podest beim Halfpipe-Weltcup in Secret Garden, China, Dezember 2026" loading="lazy">
+      <figcaption>Secret Garden, China · 11. Dezember 2026 · 3. Rang</figcaption>
+    </figure>
+    <figure>
+      <img src="img/podium.jpg" alt="David Habluetzel auf dem Podium beim Weltcup in Calgary, Januar 2026" loading="lazy">
+      <figcaption>Calgary, Kanada · Januar 2026 · 2. Rang</figcaption>
+    </figure>
+  </div>
+  <div class="wrap col stack" style="margin-top:34px">
+    <p class="pull" style="max-width:26ch">Jedes dieser Ziele stand zuerst auf Papier.</p>
+    <p>Im Januar 2026 fuhr ich in Calgary auf mein erstes Weltcup-Podest, zehn Jahre nach meinem ersten Weltcup-Start. Elf Monate später, am 11. Dezember 2026, wurde ich beim Saisonauftakt in Secret Garden Dritter. Mit 30 Jahren und nach vier Kreuzbandrissen.</p>
+    <p>Dazwischen lag keine Abkürzung und kein Geheimnis. Nur jeden Morgen vier Minuten: drei Prioritäten, drei Dinge, für die ich dankbar bin, eine Lektion vom Tag. Genau die Seiten, die auch in deinem Journal stehen.</p>
   </div>
 </section>
 <hr class="rule">
@@ -708,13 +727,13 @@ form.anfrage{display:flex;flex-direction:column;gap:16px;min-width:0}
         <p class="lead">Keine bezahlte Rezension, keine fremde Stimme. Ich habe dieses Journal gebaut und ich benutze es selbst jeden Tag. Darum schreibe ich dir das hier persönlich.</p>
         <p>Vor meinem letzten Comeback lag ich wieder im Spital. Kreuzband gerissen, dazu nochmals eine Operation am Meniskus. Danach ein ganzes Jahr ohne Snowboard. Kein Training in der Pipe, kein Wettkampf, keine Garantie, dass ich überhaupt zurückkomme.</p>
         <p>Was mir in diesem Jahr geblieben ist, war eine einzige Gewohnheit: jeden Tag ein Eintrag in dieses Buch. Vier Minuten am Morgen. Meine drei wichtigsten Prioritäten, drei Dinge, für die ich dankbar bin, und eine Lektion vom Tag. Mehr nicht.</p>
-        <p>Im Januar 2026 stand ich wieder am Start, mein erster Weltcup nach der Pause. Und ich bin direkt auf mein erstes Weltcup-Podest gefahren.</p>
+        <p>Im Januar 2026 stand ich wieder am Start, mein erster Weltcup nach der Pause. Und ich bin direkt auf mein erstes Weltcup-Podest gefahren. Elf Monate später, beim Saisonauftakt im Dezember 2026 in China, kam das zweite dazu.</p>
         <p>Ein Notizbuch heilt kein Knie, das ist klar. Aber es hat mir in einem Jahr ohne Resultate jeden Tag gezeigt, dass ich trotzdem vorwärts komme. Schwarz auf weiss. Als es wieder ernst galt, war der Kopf bereit, weil er zwölf Monate lang jeden Morgen geübt hatte.</p>
         <p><b>Was das für dich heisst:</b> Du brauchst keinen Spitzensport, damit das funktioniert. Du brauchst ein Ziel, vier Minuten am Tag und ein Buch, das die richtigen Fragen schon für dich vorbereitet hat. Genau dafür gibt es dieses Journal.</p>
         <div class="proof">
           <div><b>Vorher</b><span>Kreuzband-Operation, erneute Operation am Meniskus, ein Jahr ohne Snowboard.</span></div>
           <div><b>Geändert</b><span>Jeden Tag ein Eintrag in dieses Journal. Vier Minuten, ohne Ausnahme.</span></div>
-          <div><b>Nachher</b><span>Erster Weltcup nach der Pause, Januar 2026: mein erstes Weltcup-Podest.</span></div>
+          <div><b>Nachher</b><span>Januar 2026 das erste Weltcup-Podest, Dezember 2026 das zweite.</span></div>
         </div>
         <div class="sig">Swissdave<span>David Habluetzel · 4× Olympionike</span></div>
       </div>
